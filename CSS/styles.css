@@ -1,0 +1,43 @@
+/* Preliminary stuff */
+*{
+    box-sizing: border-box;
+}
+.site-wrapper{
+    display: flex;
+    flex-direction: column;
+}
+
+/* Assignment specifications */
+header, footer, .hero{
+    background-color: #1f2937;
+    color: #e5e7eb;
+}
+.hero-text{
+    font-size: 48px;
+    font-weight: 900;
+    color: #f9faf8;
+}
+.hero-text p, .header-links{
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+/* hero-logo text omitted for img */
+
+button, .cta-text{
+    background-color: #3882f6;
+}
+.gallery h2{
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+}
+.quote{
+    background-color: #e5e7eb;
+}
+.quote blockquote{
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+}
+/* end of required specifications */
