@@ -1,6 +1,7 @@
 /* Preliminary stuff */
 *{
     box-sizing: border-box;
+    padding: 0;
 }
 .site-wrapper{
     display: flex;
@@ -41,3 +42,132 @@ button, .cta-text{
     font-weight: 300;
 }
 /* end of required specifications */
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+}
+.header-logo img{
+    border-radius: 300px;
+    width: 300px;
+    height: 300px;
+    margin: 100px;
+}
+.header-links{
+    display: flex;
+    gap:50px;
+    list-style-type: none;
+    padding-right: 13%;
+}
+.hero{
+    display: flex;
+}
+.hero-text, .hero-image{
+    display: flex;
+    flex:1;
+    padding-left: 100px;
+    justify-content: center;
+}
+.hero-text{
+    flex-flow: column wrap;
+    padding-bottom: 30px;
+    justify-content: center;
+}
+.hero-text button{ 
+    width: 300px;
+    height: 100px;
+    border-radius: 15px;
+    color: white;
+    font-size: 18px;
+    font-weight: 900;
+    border: none;
+    cursor: pointer;
+}
+.hero-text button:active{
+    border-style: solid;
+    border-color: aqua;
+}
+.hero img{
+    width: 35dvh;
+    height: 35dvh;
+    border-radius: 50%;
+    margin-bottom: 100px;
+}
+
+.gallery-container{
+    display: flex;
+    flex-flow: column wrap;
+    text-align: center;
+}
+.gallery-wrapper{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+.gallery-cards img{
+    max-width: 500px;
+    width: 100%;
+    outline: 10px solid rgb(87, 87, 233);
+    height: 500px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.gallery p{
+    width: 500px;
+    text-align: left;
+    padding-top: 12px;
+}
+.quote{
+    display: flex;
+    flex-flow: column wrap;
+    align-content: center;
+    padding: 500px;
+    /* outline: 10px solid red; */
+}
+figcaption{
+    display: flex;
+    /* outline: 10px solid red; */
+    justify-content: flex-end;
+    padding-right: 15%;
+    padding-bottom: 30px;
+}
+.cta{
+    display: flex;
+    justify-content: space-evenly;
+    /* background-color: #3882f6; */
+    /* outline: 10px solid red; */
+    padding: 80px 60px;
+    
+}
+.cta-wrapper{
+    outline: 10px solid black;
+    display: flex;
+    justify-content: space-between;
+    background-color: #3882f6;
+    border-radius: 15px;
+    padding: 40px 60px;
+    max-width: 70%;
+    width: 60%;
+    gap: 60px;
+    
+}
+.cta button{
+    width: 300px;
+    height: 100px;
+    border-radius: 15px;
+    color: white;
+    font-size: 18px;
+    font-weight: 900;
+    outline: 10px solid white;
+    cursor: pointer;
+    align-self: center;
+}
+.footer{
+    display: flex;
+    justify-content: center;
+}
+
+
+
